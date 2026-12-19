@@ -16,7 +16,8 @@ jobs:
       with:
         java-version: '17'
         distribution: 'temurin'
-
+- name: Generate Gradle Wrapper
+  run: gradle wrapper
     - name: Grant execute permission
       run: chmod +x gradlew
 
